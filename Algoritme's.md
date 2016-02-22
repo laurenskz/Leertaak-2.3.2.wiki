@@ -1,1 +1,1 @@
-Er worden verschillende algoritmes gebruikt binnen deze leertaak. Voor het maken van een boom wordt gebruik gemaakt van:
+Er worden verschillende algoritmes gebruikt binnen deze leertaak. Voor het maken van een boom wordt gebruik gemaakt van:Een algoritme op basis van information entropy.
